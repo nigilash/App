@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NigiLash ✨</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;800&display=swap');
+
+*{
+    box-sizing:border-box;
+    font-family:'Vazirmatn',sans-serif;
+}
+
+body{
+    margin:0;
+    min-height:100vh;
+    background:linear-gradient(135deg,#f8eaff,#ffffff,#ead8ff);
+    color:#3b2548;
+}
+
+.container{
+    padding:25px;
+}
+
+
+/* Header */
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:800;
+    color:#8d4cc4;
+}
+
+.logo span{
+    color:#d48cff;
+}
+
+.profile{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    background:#ffffffaa;
+    backdrop-filter:blur(10px);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+
+/* Welcome */
+
+.welcome{
+    background:#ffffff70;
+    backdrop-filter:blur(15px);
+    padding:25px;
+    border-radius:30px;
+    box-shadow:0 10px 30px #b982d533;
+}
+
+.welcome h2{
+    margin:0;
+}
+
+
+/* Cards */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+    margin-top:20px;
+}
+
+
+.card{
+    background:#ffffff80;
+    backdrop-filter:blur(15px);
+    padding:20px;
+    border-radius:25px;
+    box-shadow:0 8px 25px #c79be933;
+}
+
+
+.number{
+    font-size:28px;
+    font-weight:800;
+    color:#8d4cc4;
+}
+
+
+/* Menu */
+
+.menu{
+    margin-top:25px;
+}
+
+
+.item{
+    background:#ffffff90;
+    padding:18px;
+    border-radius:22px;
+    margin-bottom:12px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.item:hover{
+    transform:translateY(-3px);
+    background:white;
+}
+
+
+/* Button */
+
+button{
+    width:100%;
+    border:none;
+    padding:18px;
+    border-radius:25px;
+    background:#9b59d1;
+    color:white;
+    font-size:17px;
+    margin-top:20px;
+    cursor:pointer;
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<div class="header">
+
+<div class="logo">
+Nigi<span>Lash</span> ✨
+</div>
+
+<div class="profile">
+👁️
+</div>
+
+</div>
+
+
+
+<div class="welcome">
+
+<h2>سلام نگین 🤍</h2>
+
+<p>
+به مدیریت هوشمند کسب‌وکار مژه خوش آمدی
+</p>
+
+</div>
+
+
+
+
+<div class="cards">
+
+
+<div class="card">
+<div>مشتری امروز</div>
+<div class="number">3</div>
+</div>
+
+
+<div class="card">
+<div>رزرو جدید</div>
+<div class="number">5</div>
+</div>
+
+
+<div class="card">
+<div>درآمد امروز</div>
+<div class="number">850K</div>
+</div>
+
+
+<div class="card">
+<div>ترمیم نزدیک</div>
+<div class="number">7</div>
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="menu">
+
+
+<div class="item">
+👩🏻 مشتری‌ها
+<span>›</span>
+</div>
+
+
+<div class="item">
+📅 نوبت‌ها
+<span>›</span>
+</div>
+
+
+<div class="item">
+💰 درآمد و هزینه
+<span>›</span>
+</div>
+
+
+<div class="item">
+📦 موجودی لوازم
+<span>›</span>
+</div>
+
+
+<div class="item">
+📸 گالری کارها
+<span>›</span>
+</div>
+
+
+</div>
+
+
+
+
+<button onclick="hello()">
++ ثبت مشتری جدید
+</button>
+
+
+</div>
+
+
+
+<script>
+
+function hello(){
+alert("مشتری جدید اضافه شد ✨");
+}
+
+</script>
+
+
+</body>
+</html>
